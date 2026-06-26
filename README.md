@@ -1,4 +1,4 @@
-# 🏆 Auction Platform
+# Auction Platform
 
 A full-stack real-time auction platform enabling users to participate in live auctions, place bids, manage items and wishlists, with comprehensive admin controls and real-time notifications.
 
@@ -6,7 +6,7 @@ A full-stack real-time auction platform enabling users to participate in live au
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -27,7 +27,7 @@ A full-stack real-time auction platform enabling users to participate in live au
 
 ---
 
-## 🎯 Overview
+## Overview
 
 The Auction Platform is a comprehensive e-commerce solution designed for conducting real-time auctions. It provides an intuitive user interface for bidders, robust admin tools for auction management, and a sophisticated backend supporting live bidding, notifications, and payment management through a virtual currency system called "Kogbucks."
 
@@ -40,32 +40,32 @@ The Auction Platform is a comprehensive e-commerce solution designed for conduct
 
 ---
 
-## ✨ Features
+## Features
 
 ### User Features
-- ✅ **Authentication:** User registration, login, and email OTP verification
-- ✅ **Live Auctions:** Participate in real-time auctions with live bidding
-- ✅ **Bidding System:** Place, outbid, and track bids with validation rules
+- **Authentication:** User registration, login, and email OTP verification
+- **Live Auctions:** Participate in real-time auctions with live bidding
+- **Bidding System:** Place, outbid, and track bids with validation rules
   - Minimum one bid required in first 30 minutes to continue bidding
-- ✅ **Wishlist Management:** Add, view, and manage favorite items
-- ✅ **Notifications:** Real-time alerts for outbids, wins, and auction updates
-- ✅ **Chat & Messaging:** Communication during auctions and direct messaging
-- ✅ **User Profile:** View and manage account information and bid history
-- ✅ **Kogbucks System:** Virtual currency for auction participation
+- **Wishlist Management:** Add, view, and manage favorite items
+- **Notifications:** Real-time alerts for outbids, wins, and auction updates
+- **Chat & Messaging:** Communication during auctions and direct messaging
+- **User Profile:** View and manage account information and bid history
+- **Kogbucks System:** Virtual currency for auction participation
 
 ### Admin Features
-- ✅ **Admin Dashboard:** Overview of auctions, users, and system statistics
-- ✅ **Auction Management:** Create, edit, schedule, and close auctions
-- ✅ **Item Management:** Add, categorize, and manage auction items
-- ✅ **User Management:** View user information and activity
-- ✅ **Auction Reports:** Detailed analytics and reports on auction performance
-- ✅ **Chat Management:** Monitor and manage user communications
-- ✅ **Notifications:** Send system-wide or targeted notifications to users
-- ✅ **Prize Draw:** Automated prize distribution for auction winners
+- **Admin Dashboard:** Overview of auctions, users, and system statistics
+- **Auction Management:** Create, edit, schedule, and close auctions
+- **Item Management:** Add, categorize, and manage auction items
+- **User Management:** View user information and activity
+- **Auction Reports:** Detailed analytics and reports on auction performance
+- **Chat Management:** Monitor and manage user communications
+- **Notifications:** Send system-wide or targeted notifications to users
+- **Prize Draw:** Automated prize distribution for auction winners
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Backend
 | Technology | Purpose |
@@ -99,7 +99,7 @@ The Auction Platform is a comprehensive e-commerce solution designed for conduct
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 group-project-team-03/
@@ -198,7 +198,7 @@ group-project-team-03/
 
 ---
 
-## 📦 Prerequisites & Installation
+## Prerequisites & Installation
 
 ### Requirements
 - **Node.js:** v16 or higher
@@ -228,7 +228,7 @@ group-project-team-03/
 
 ---
 
-## ⚙️ Environment Configuration
+## Environment Configuration
 
 ### Backend Environment Variables
 
@@ -300,7 +300,7 @@ docker run -d -p 27017:27017 --name mongodb mongo:latest
 
 ---
 
-## 🚀 Running the Application
+## Running the Application
 
 ### Development Mode
 
@@ -353,7 +353,7 @@ npm test
 
 ---
 
-## 🔌 API Endpoints Overview
+## API Endpoints Overview
 
 ### Authentication (`/api/auth/otp`)
 | Method | Endpoint | Description |
@@ -421,7 +421,7 @@ npm test
 
 ---
 
-## 💾 Database Models
+## Database Models
 
 ### User
 ```javascript
@@ -500,7 +500,7 @@ npm test
 
 ---
 
-## 🔐 Authentication & Authorization
+## Authentication & Authorization
 
 ### JWT Authentication Flow
 
@@ -538,7 +538,7 @@ npm test
 
 ---
 
-## 🗺️ Frontend Routes & Components
+## Frontend Routes & Components
 
 ### User Routes
 | Path | Component | Purpose |
@@ -567,7 +567,7 @@ npm test
 
 ---
 
-## 🎯 Key Features Explained
+## Key Features Explained
 
 ### 1. Real-time Bidding System
 - Users can place bids during live auctions
@@ -607,7 +607,7 @@ npm test
 
 ---
 
-## 👨‍💻 Development Workflow
+## Development Workflow
 
 ### Code Organization
 - Backend: MVC-like pattern with models, routes, middleware
@@ -683,7 +683,7 @@ npm test
 
 ---
 
-## 🐳 Docker Deployment
+## Docker Deployment
 
 ### Building Docker Images
 
@@ -723,7 +723,7 @@ docker-compose up -d
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -780,7 +780,7 @@ ng serve --verbose
 
 ---
 
-## 👥 Team Members
+## Team Members
 
 | Name | Role |
 |------|------|
@@ -792,13 +792,13 @@ ng serve --verbose
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the ISC License.
 
 ---
 
-## 📞 Support & Questions
+## Support & Questions
 
 For issues, questions, or contributions:
 1. Check existing GitHub issues
