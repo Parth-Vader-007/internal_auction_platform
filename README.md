@@ -2,8 +2,6 @@
 
 A full-stack real-time auction platform enabling users to participate in live auctions, place bids, manage items and wishlists, with comprehensive admin controls and real-time notifications.
 
-**Repository:** [group-project-team-03](https://github.com/ShaimaaAliECE/group-project-team-03)
-
 ---
 
 ## Table of Contents
