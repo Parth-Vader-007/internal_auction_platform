@@ -1,0 +1,425 @@
+/* Login Panel Styling */
+.login-panel {
+  border-radius: 24px;
+  padding: 3.5rem 3rem;
+  background: #f6f9ff;
+  border: 1px solid #c4d4ea;
+  backdrop-filter: blur(18px);
+  box-shadow: 
+    0 12px 24px rgba(19, 75, 147, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  animation: rise 0.9s ease forwards;
+  max-width: 460px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* Auth Background */
+:host {
+  background: #ffffff;
+}
+
+:host ::ng-deep .auth {
+  background: #ffffff;
+  padding: 3.5rem 5vw;
+  min-height: 100vh;
+}
+
+/* Header Styling */
+.login-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.login-logo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.login-logo {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+.login-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.login-kicker {
+  display: none;
+}
+
+.login-title {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #27323b;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.login-subtitle {
+  margin: 0;
+  color: #546b82;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+/* Form Styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.75rem;
+  color: #546b82;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #27323b;
+  letter-spacing: 0.02em;
+}
+
+.form-helper {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #7e8a9a;
+  margin-top: -0.5rem;
+  font-weight: 500;
+}
+
+.form-input {
+  background: #ffffff;
+  border: 1.5px solid #dbe5f5;
+  border-radius: 12px;
+  padding: 0.95rem 1.1rem;
+  color: #27323b;
+  font-size: 1rem;
+  font-weight: 500;
+  width: 100%;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-input::placeholder {
+  color: #a8b8cc;
+}
+
+.form-input:focus {
+  background: #f9fbff;
+  border-color: #134b93;
+  box-shadow: 
+    0 0 0 3px rgba(19, 75, 147, 0.1),
+    inset 0 1px 4px rgba(19, 75, 147, 0.05);
+}
+
+.form-input:disabled {
+  background: #f0f4fb;
+  color: #9fb0c1;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.form-input--otp {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+}
+
+/* OTP Container */
+.otp-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeInUp 0.4s ease;
+}
+
+/* Dev OTP Preview (Development Mode) */
+.dev-otp-preview {
+  background: #fff8e6;
+  border: 1px solid #ffd966;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.dev-label {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  color: #c29200;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.dev-value {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #c29200;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.1em;
+}
+
+/* Button Styling */
+.login-button {
+  background: linear-gradient(135deg, #134b93 0%, #0f3f7e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 1.05rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  box-shadow: 
+    0 8px 24px rgba(19, 75, 147, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  letter-spacing: 0.02em;
+  font-family: inherit;
+}
+
+.login-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #1559a8 0%, #0d3a6f 100%);
+  box-shadow: 
+    0 12px 32px rgba(19, 75, 147, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+.login-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 
+    0 4px 12px rgba(19, 75, 147, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.login-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Button Spinner */
+.button-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* Change Email Button */
+.change-email-button {
+  background: transparent;
+  color: #134b93;
+  border: 1px solid #c4d4ea;
+  border-radius: 12px;
+  padding: 0.9rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  letter-spacing: 0.02em;
+}
+
+.change-email-button:hover:not(:disabled) {
+  background: #f0f6ff;
+  border-color: #9fb9dc;
+  color: #0f3f7e;
+}
+
+.change-email-button:active:not(:disabled) {
+  background: #e8f0ff;
+}
+
+.change-email-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Status Message */
+.form-message {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+  background: #e8f5ff;
+  color: #0f3f7e;
+  border: 1px solid #b9d9f7;
+  animation: fadeIn 0.3s ease;
+}
+
+.form-message--error {
+  background: #ffe8e8;
+  color: #c41c3f;
+  border-color: #f5b4a8;
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  border-top: 1px solid #dbe5f5;
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.login-terms {
+  margin: 0;
+  color: #7e8a9a;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.footer-link {
+  color: #134b93;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #0f3f7e;
+  text-decoration: underline;
+}
+
+.login-copyright {
+  margin: 0;
+  color: #a8b8cc;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+/* Animations */
+@keyframes rise {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .login-panel {
+    padding: 2.5rem 1.75rem;
+    border-radius: 20px;
+    gap: 2rem;
+  }
+
+  .login-logo {
+    width: 64px;
+    height: 64px;
+  }
+
+  .login-title {
+    font-size: 1.8rem;
+  }
+
+  .login-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .form-input {
+    padding: 0.85rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  .login-button,
+  .change-email-button {
+    padding: 0.95rem 1.25rem;
+    font-size: 0.95rem;
+  }
+
+  .form-label {
+    font-size: 0.85rem;
+  }
+
+  .login-footer {
+    padding-top: 1.5rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .login-panel {
+    padding: 2rem 1.5rem;
+  }
+
+  .login-title {
+    font-size: 1.6rem;
+  }
+
+  .form-input--otp {
+    font-size: 1.2rem;
+  }
+}

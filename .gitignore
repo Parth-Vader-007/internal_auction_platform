@@ -1,0 +1,40 @@
+# --- Secrets / env files ---
+.env
+.env.*
+!.env.example
+backend/login-success
+
+
+# --- Node / Express ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# --- Build output ---
+dist/
+out/
+build/
+coverage/
+
+# --- Angular / tooling caches ---
+.angular/cache/
+.cache/
+
+# --- IDE / OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/
+
+# --- Keep explicit ignores (subfolders) ---
+backend/node_modules/
+frontend/node_modules/
